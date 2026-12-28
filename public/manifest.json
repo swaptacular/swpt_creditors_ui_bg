@@ -28,7 +28,7 @@
       "sizes": "1280x640",
       "type": "image/png",
       "form_factor": "wide",
-      "label": "Преглед на моят портфейл"
+      "label": "Преглед на моя портфейл"
     },
     {
       "src": "screenshots/wide2.png",
@@ -42,7 +42,7 @@
       "sizes": "640x1280",
       "type": "image/png",
       "form_factor": "narrow",
-      "label": "Преглед на моят портфейл"
+      "label": "Преглед на моя портфейл"
     },
     {
       "src": "screenshots/narrow2.png",

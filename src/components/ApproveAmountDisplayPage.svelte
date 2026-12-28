@@ -187,7 +187,7 @@
                 </svelte:fragment>
                 <HelperText style="word-break: break-word" slot="helper" persistent>
                   Сума, която считате за незначителна или маловажна.
-                  Тя трябва да бъде равна или по-голяма от
+                  Тя трябва да бъде не по-малка от
                   {minNegligibleAmount} {action.unit}.
                   {appConfig.siteTitle} ще използва тази сума, за да
                   прецени дали сметката може да бъде закрита и дали

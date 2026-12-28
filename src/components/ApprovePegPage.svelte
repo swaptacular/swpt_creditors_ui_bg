@@ -215,13 +215,13 @@
                     <li>
                       Всеки
                       <em class="amount">{peggedUnitAmount}</em> във вашата сметка
-                      към "{peggedDebtorName}", ще се приемат за равни на
+                      към „{peggedDebtorName}“ ще се приемат за равни на
                       <em class="amount">{pegUnitAmount}</em>.
                     </li>
                     {#if finalUnitAmount !== undefined }
                       <li>
                         Тъй като „{pegDebtorName}“ е
-                        обвързан с друга валута, всеки
+                        обвързана с друга валута, всеки
                         <em class="amount">{peggedUnitAmount}</em> във
                         вашата сметка към „{peggedDebtorName}“ ще
                         се приемат за равни на
