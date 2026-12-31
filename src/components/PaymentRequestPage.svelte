@@ -265,8 +265,10 @@
                   {/if}
                 </svelte:fragment>
                 <HelperText slot="helper" persistent>
-                  Сумата за плащане. Можете да въведете „0“, за да
-                  създадете универсална покана за плащане.
+                  Сумата за плащане. Въведете „0“, за да създадете
+                  универсална покана за плащане, която позволява
+                  получаването на множество плащания на произволна
+                  стойност.
                 </HelperText>
               </Textfield>
             </Cell>
@@ -301,7 +303,7 @@
                 type="datetime-local"
                 bind:invalid={invalidDeadline}
                 bind:value={deadline}
-                label="Краен срок за плащане"
+                label="Краен срок (по желание)"
                 >
                 <svelte:fragment slot="trailingIcon">
                   {#if invalidDeadline}
